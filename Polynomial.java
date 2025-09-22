@@ -66,6 +66,7 @@ public class Polynomial
 
     public boolean hasRoot(double x)
     {
-    	return evaluate(x) == 0.0;
-    }
+    	double val = evaluate(x);
+    	return Math.abs(val) < 1e-6;
+	}
 }
